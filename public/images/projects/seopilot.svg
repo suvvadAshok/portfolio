@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#F7F8FA"/>
+  <rect x="40" y="36" width="720" height="428" rx="14" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+  <rect x="40" y="36" width="720" height="48" rx="14" fill="#F7F8FA"/>
+  <text x="68" y="66" fill="#171717" font-family="system-ui, sans-serif" font-size="15" font-weight="700">SEOPilot (OpenAutoSEO)</text>
+  <rect x="68" y="114" width="196" height="254" rx="10" fill="#F7F8FA" stroke="#E5E7EB"/>
+  <text x="88" y="144" fill="#171717" font-family="system-ui, sans-serif" font-size="12" font-weight="600">1. BYOK AI Engines</text>
+  <rect x="88" y="164" width="156" height="32" rx="6" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <text x="102" y="184" fill="#171717" font-family="system-ui, sans-serif" font-size="12">Google Gemini</text>
+  <rect x="88" y="208" width="156" height="32" rx="6" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <text x="102" y="228" fill="#171717" font-family="system-ui, sans-serif" font-size="12">OpenRouter</text>
+  <rect x="88" y="252" width="156" height="32" rx="6" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <text x="102" y="272" fill="#171717" font-family="system-ui, sans-serif" font-size="12">OpenAI / Anthropic</text>
+  <rect x="292" y="114" width="216" height="254" rx="10" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="312" y="144" fill="#2563EB" font-family="system-ui, sans-serif" font-size="12" font-weight="600">2. SEO &amp; GEO Autopilot</text>
+  <rect x="312" y="168" width="176" height="12" rx="6" fill="#2563EB" fill-opacity="0.25"/>
+  <rect x="312" y="194" width="156" height="10" rx="5" fill="#737373" fill-opacity="0.35"/>
+  <rect x="312" y="216" width="166" height="10" rx="5" fill="#737373" fill-opacity="0.35"/>
+  <rect x="312" y="248" width="176" height="92" rx="8" fill="#FFFFFF" stroke="#BFDBFE"/>
+  <text x="400" y="299" text-anchor="middle" fill="#171717" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Drizzle + SQLite / Turso</text>
+  <rect x="536" y="114" width="196" height="254" rx="10" fill="#F7F8FA" stroke="#E5E7EB"/>
+  <text x="556" y="144" fill="#171717" font-family="system-ui, sans-serif" font-size="12" font-weight="600">3. CMS Publishing</text>
+  <rect x="556" y="164" width="156" height="32" rx="6" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <text x="570" y="184" fill="#171717" font-family="system-ui, sans-serif" font-size="12">Sanity CMS</text>
+  <rect x="556" y="208" width="156" height="32" rx="6" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <text x="570" y="228" fill="#171717" font-family="system-ui, sans-serif" font-size="12">WordPress REST</text>
+  <rect x="556" y="252" width="156" height="32" rx="6" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <text x="570" y="272" fill="#171717" font-family="system-ui, sans-serif" font-size="12">HMAC Webhooks</text>
+  <text x="400" y="428" text-anchor="middle" fill="#737373" font-family="system-ui, sans-serif" font-size="13" font-weight="500">SEOPILOT • AUTOMATED SEO &amp; CMS PUBLISHING PLATFORM</text>
+</svg>
+
